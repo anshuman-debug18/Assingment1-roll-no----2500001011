@@ -10,5 +10,5 @@ Write a program to display your name, roll number, branch and university name us
 
 print("Name:", "Anshuman")
 print("Roll Number:", "2500001011")
-print("Branch:","CSE: "))
-print("University:", "Uttarakhand Technical University"))
+print("Branch:","CSE: ")
+print("University:", "Uttarakhand Technical University")
